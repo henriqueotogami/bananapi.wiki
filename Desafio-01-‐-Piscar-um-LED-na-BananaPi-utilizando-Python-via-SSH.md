@@ -90,6 +90,21 @@ O circuito elétrico mostrado acima, é composto dos seguintes itens:
 
 <hr>
 
+#### Algoritmo
+
+01. Exportar o pino do GPIO 7
+02. Escrever a direção do pino
+03. Ler o valor do pino
+04. Ler a direção do pino
+05. Entra no loop de intervalo 1 a 10
+06. Escreve o valor 1 (nível lógico alto) no pino
+07. Aguarda 3 segundos
+08. Escreve o valor 0 (nível lógico baixo) no pino
+09. Aguarda 3 segundos
+10. Encerra o loop quanto chegar no décimo ciclo
+
+<br>
+
 #### Código em Python — Blink.py
 
 ````python
@@ -113,6 +128,8 @@ for index in range(10):
 
 ````
 O código mostrado acima foi desenvolvido em Python para executar os comandos de Shell Script na BananaPi. Esses comandos vão gerenciar o pino de GPIO que alimenta o LED, conforme essas etapas:
+
+<br>
 
 ##### Comandos Shell
 
@@ -144,7 +161,7 @@ $ sudo echo 1 > /sys/class/gpio/gpio7/value
 $ sudo echo 0 > /sys/class/gpio/gpio7/value
 ```
 
-<hr>
+<br>
 
 ###### Consulta: $ sudo cat
 
