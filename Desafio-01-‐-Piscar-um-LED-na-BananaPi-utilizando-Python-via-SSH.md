@@ -2,7 +2,9 @@
 
 > Este desafio irá demonstrar como fazer um LED piscar, utilizando o microcomputador BananaPi e um script em Python, via SSH.
 
-#### [Artigo no Medium: Como piscar um LED utilizando BananaPi e Python via SSH](https://medium.com/@henriqueotogami/como-piscar-um-led-utilizando-bananapi-e-python-via-ssh-5519aed8567f)
+#### Artigo no Medium
+
+[Como piscar um LED utilizando BananaPi e Python via SSH](https://medium.com/@henriqueotogami/como-piscar-um-led-utilizando-bananapi-e-python-via-ssh-5519aed8567f)
 
 <hr>
 
@@ -211,4 +213,4 @@ $ python3 blink.py
 
 — 04 - [Gist — Blink.py — Script em Python](https://gist.github.com/henriqueotogami/24deff47cd073b707185ff0506eec10c)
 
-— [x] 05 - [Fritzing — Circuito Elétrico](https://github.com/henriqueotogami/bananapi/blob/237389b0b6fb0d649e8485e428d94319e5387cef/fritzing/Blink.fzz)
+— 05 - [Fritzing — Circuito Elétrico](https://github.com/henriqueotogami/bananapi/blob/237389b0b6fb0d649e8485e428d94319e5387cef/fritzing/Blink.fzz)
