@@ -114,35 +114,39 @@ for index in range(10):
 ````
 O código mostrado acima foi desenvolvido em Python para executar os comandos de Shell Script na BananaPi. Esses comandos vão gerenciar o pino de GPIO que alimenta o LED, conforme essas etapas:
 
-##### Comandos Shell utilizados no código em python mostrado acima
+##### Comandos Shell
 
-###### sudo echo
+> Explicação dos comandos shell utilizados no código em python mostrado acima.
 
-- Exportação do pino físico: 29 (GPIO 7)
+###### Escrita: $ sudo echo
+
+- Exportação do pino físico: **29 (GPIO 7)**
 
 ```shell
 $ sudo echo 7 > /sys/class/gpio/export
 ```
 
-- Definição de direção do pino: saída (out)
+- Definição de direção do pino: **saída (out)**
 
 ```shell
 $ sudo echo out > /sys/class/gpio/gpio7/direction
 ```
 
-- Definição do valor de nível lógico: alto (1)
+- Definição do valor de nível lógico: **alto (1)**
 
 ```shell
 $ sudo echo 1 > /sys/class/gpio/gpio7/value
 ```
 
-- Definição do valor de nível lógico: baixo (0)
+- Definição do valor de nível lógico: **baixo (0)**
 
 ```shell
 $ sudo echo 0 > /sys/class/gpio/gpio7/value
 ```
 
-###### sudo cat
+<hr>
+
+###### Consulta: $ sudo cat
 
 - Consultar a direção do pino:
 
@@ -152,4 +156,61 @@ $ sudo cat /sys/class/gpio/gpio7/direction
 
 - Consultar o valor do pino:
 
+````shell
 $ sudo cat /sys/class/gpio/gpio7/value
+````
+
+> Observação: Considerei utilizar o comando **sudo** em todas as etapas para garantir que teria permissões de nível de administrador para gerenciar o pino do GPIO.
+
+<hr>
+
+#### Conexão via SSH
+
+Envio do arquivo Blink.py para a BananaPi
+Para enviar o arquivo com o código em Python, basta utilizar o comando abaixo:
+
+```powershell
+$ scp /Users/henriqueotogami/bananapi/blink.py pi@bananapi-zero.local:
+```
+
+A senha será requerida e, após ser inserida, o arquivo será enviado.
+
+> Observação: o envio do arquivo deve ser feito antes do acesso a BananaPi via SSH. 
+> 
+> Se o login já tiver sido feito, será necessário realizar o logout para enviar o arquivo e o login logo em seguida.
+
+<hr>
+
+#### Acesso a BananaPi
+
+Para realizar o acesso remotamente da BananaPi, envie o seguinte comando:
+
+```powershell
+$ ssh pi@bananapi-zero.local
+```
+
+A senha de login da BananaPi será requerida e, após ser inserida, o login será iniciado.
+
+<hr>
+
+#### Execução do código via terminal
+
+Para que o arquivo com o script em Python seja executado, utilize o seguinte comando:
+
+```powershell
+$ python3 blink.py
+```
+
+<hr>
+
+#### Referências
+
+— 01 - [BananaPi — Introdução](https://wiki.banana-pi.org/Getting_Started_with_M2_Zero)
+
+— 02 - [BananaPi — Documentação](https://wiki.banana-pi.org/Banana_Pi_BPI-M2_ZERO)
+
+— 03 - [BananaPi — Esquema Elétrico](https://drive.google.com/file/d/1eJDDFe7qNPcU8ZRM_oKSinnoIQdRpBUj/view?usp=sharing)
+
+— 04 - [Gist — Blink.py — Script em Python](https://gist.github.com/henriqueotogami/24deff47cd073b707185ff0506eec10c)
+
+— [x] 05 - [Fritzing — Circuito Elétrico](https://github.com/henriqueotogami/bananapi/blob/237389b0b6fb0d649e8485e428d94319e5387cef/fritzing/Blink.fzz)
