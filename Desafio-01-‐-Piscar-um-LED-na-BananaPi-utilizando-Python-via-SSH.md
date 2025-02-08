@@ -8,10 +8,10 @@
 
 Arquivos utilizados nesse repositório:
 
-- fritzing/Blink.fzz
-- python/blink.py
-- shell/Blink.sh
-- shell/SendBlink.sh
+- [fritzing/Blink.fzz](https://github.com/henriqueotogami/bananapi/blob/main/fritzing/Blink.fzz)
+- [python/blink.py](https://github.com/henriqueotogami/bananapi/blob/main/python/blink.py)
+- [shell/Blink.sh](https://github.com/henriqueotogami/bananapi/blob/main/shell/Blink.sh)
+- [shell/SendBlink.sh](https://github.com/henriqueotogami/bananapi/blob/main/shell/SendBlink.sh)
 
 <hr>
 
@@ -24,8 +24,6 @@ Arquivos utilizados nesse repositório:
 05. Ligação de Circuito Elétrico
 06. Código em Python — Blink.py
 07. Conexão via SSH
-08. Vídeo Demonstrativo
-09. Referências
 
 <hr>
 
