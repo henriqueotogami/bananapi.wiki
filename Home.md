@@ -1,0 +1,15 @@
+## BananaPi
+### Página principal
+
+#### Descrição
+
+> Repositório destinado a scripts utilizados em estudos de sistemas embarcados utilizando o microomputador Bananapi.
+
+<hr>
+
+#### Sumário
+
+- [x] Piscar um LED na BananaPi utilizando Python via SSH
+- [x] Notificar o acionamento do LED utilizando Python para um Web Client MQTT
+
+<hr>
